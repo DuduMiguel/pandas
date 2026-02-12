@@ -1,0 +1,1 @@
+SELECT IdCliente, COUNT( DISTINCT IdTransacao ) AS QtdTrans FROM transacoes GROUP BY IdCliente

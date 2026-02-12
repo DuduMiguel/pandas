@@ -1,0 +1,1 @@
+SELECT * FROM classificacao_transacoes;
